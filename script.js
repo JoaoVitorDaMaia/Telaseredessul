@@ -423,7 +423,7 @@
     if (servico) msg += `*Serviço:* ${encodeURIComponent(servico)}%0A`;
     if (mensagem) msg += `*Mensagem:* ${encodeURIComponent(mensagem)}`;
 
-    const whatsappURL = `https://wa.me/5548999999999?text=${msg}`;
+    const whatsappURL = `https://wa.me/5548984924606?text=${msg}`;
     window.open(whatsappURL, "_blank", "noopener,noreferrer");
 
     form.reset();
